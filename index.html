@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Las 24 puertas</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Caveat:wght@600&family=DM+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas class="nieve" id="nieve" aria-hidden="true"></canvas>
+
+<div class="intro" id="intro">
+  <div class="intro-in">
+    <p class="eyebrow">Diciembre ha llegado</p>
+    <h2 id="introTitulo"></h2>
+    <button class="portal" id="portal" type="button" aria-label="Tocar la puerta para entrar">
+      <span class="marco">
+        <span class="pint">
+          <span class="pt izq"></span><span class="pt der"></span>
+          <span class="aldaba"></span>
+          <span class="placa" id="placa"></span>
+        </span>
+      </span>
+    </button>
+    <p class="pista">Toca la puerta para entrar</p>
+  </div>
+</div>
+
+<main>
+  <header class="cab">
+    <p class="eyebrow dorado">Para</p>
+    <h1 id="titulo" tabindex="-1"></h1>
+    <p class="lead">Este diciembre tienes una sorpresa cada día. Son 24 puertas, y detrás de cada una hay algo que quería decirte o regalarte.</p>
+    <p class="firma" id="firma"></p>
+  </header>
+
+  <p class="vista" id="vista" hidden>Vista previa: todas las puertas están desbloqueadas. Quita #vista-previa del enlace para ver el calendario real.</p>
+
+  <section class="estado" aria-label="Avance del calendario">
+    <div>
+      <p class="etq" id="relojEtq">Próxima puerta</p>
+      <p class="reloj" id="reloj"></p>
+    </div>
+    <div class="progreso">
+      <p class="etq" id="progTxt"></p>
+      <div class="barra"><span id="barra"></span></div>
+    </div>
+  </section>
+
+  <div class="malla-wrap"><div class="malla" id="malla"></div></div>
+
+  <p class="pie">Se abre una puerta por día, a la medianoche. Si hoy ya abriste la tuya, vuelve mañana.</p>
+</main>
+
+<div class="velo" id="velo" hidden>
+  <canvas id="confeti" aria-hidden="true"></canvas>
+  <article class="hoja" id="hoja" role="dialog" aria-modal="true" aria-labelledby="hTitulo">
+    <div class="hoja-top"><span class="dia" id="hDia"></span><span class="chip" id="hTipo"></span></div>
+    <h3 id="hTitulo"></h3>
+    <p class="texto" id="hTexto"></p>
+    <p class="firma" id="hFirma"></p>
+    <button class="cerrar" id="cerrar" type="button">Cerrar</button>
+  </article>
+</div>
+<div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
